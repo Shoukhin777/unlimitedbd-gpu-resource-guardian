@@ -1,0 +1,24 @@
+{
+  "as_of": 100,
+  "max_age": 10,
+  "reserve_mb": 2048,
+  "request_mb": 4096,
+  "gpus": [
+    {
+      "id": "gpu-a",
+      "at": 98,
+      "total_mb": 12288,
+      "used_mb": 4096,
+      "protected": true,
+      "eligible": true
+    },
+    {
+      "id": "gpu-b",
+      "at": 99,
+      "total_mb": 12288,
+      "used_mb": 2048,
+      "protected": false,
+      "eligible": true
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# UnlimitedBD GPU Resource Guardian
+
+> Evaluate GPU job admission against protected AI workload observations, freshness, minimum free VRAM reserve and explicit GPU eligibility.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: GPU inventory, observation timestamps, protected workload declarations and an explicit requested VRAM amount; optional local nvidia-smi inventory.
+
+Outputs: Conservative admission recommendation and denial reasons.
+
+Limits: Advisory only; no GPU reservation, process termination, model eviction or render dispatch. GPU observations can race, and free memory alone does not guarantee performance. Never substitute for an exclusive scheduler.
